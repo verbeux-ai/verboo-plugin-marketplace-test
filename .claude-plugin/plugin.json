@@ -1,0 +1,14 @@
+{
+  "name": "verboo-marketplace-test",
+  "version": "0.1.0",
+  "description": "Plugin seguro de demonstração para validar o fluxo da marketplace do Verboo Code.",
+  "license": "MIT",
+  "author": {
+    "name": "Verboo"
+  },
+  "keywords": [
+    "verboo-code",
+    "marketplace",
+    "test"
+  ]
+}
